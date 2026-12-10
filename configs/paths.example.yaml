@@ -1,0 +1,38 @@
+# Standardized Path Configuration Template (copy to configs/paths.yaml and customize)
+# Scripts also accept environment variables:
+#   SIGNALING_SCFM_GF_DIR          -> path to Geneformer-V2-104M pretrained weights
+#   SIGNALING_SCFM_SCGPT_DIR       -> path to scGPT_human pretrained weights
+#   SIGNALING_SCFM_CKPT_DIR        -> path to extracted Signaling-scFM checkpoints/
+#   SIGNALING_SCFM_DATA_WAREHOUSE  -> path to downloaded external cohorts (for full retraining)
+
+project:
+  name: "signaling-from-biology-to-transcriptomics"
+  short_name: "signaling_scfm"
+
+paths:
+  linux_or_wsl2:
+    project_root: "/path/to/signaling-scfm"
+    warehouse_root: "/path/to/signaling-scfm/data/external_warehouse"
+    model_cache_root: "~/scfm_cache/signaling_scfm/models"
+    fast_scratch_root: "~/scfm_cache/signaling_scfm/scratch"
+  windows:
+    project_root: 'C:\path\to\signaling-scfm'
+    warehouse_root: 'C:\path\to\signaling-scfm\data\external_warehouse'
+    model_cache_root: 'C:\scfm_cache\signaling_scfm\models'
+    fast_scratch_root: 'C:\scfm_cache\signaling_scfm\scratch'
+
+subdirs:
+  raw_data: "data/raw"
+  non_sequencing: "data/non_sequencing"
+  interim_data: "data/interim"
+  processed_h5ad: "data/processed"
+  metadata: "data/metadata"
+  metadata_templates: "data/metadata/templates"
+  splits: "data/metadata/splits"
+  manifest: "data/manifest"
+  configs: "configs"
+  models: "models"
+  results: "results"
+  logs: "logs"
+
+download_manifest: "configs/download_manifest.tsv"

@@ -1,0 +1,41 @@
+cohort	model	dropout_rate	raw_auroc	umi_ctrl_auroc
+GSE152469_PureCLL_Blind	1a. Complete Signaling-scFM (CondDeconf LoRA, s42)	0.0	0.8836980000000001	0.926715
+GSE152469_PureCLL_Blind	1a. Complete Signaling-scFM (CondDeconf LoRA, s42)	0.3	0.8649119999999999	0.894404
+GSE152469_PureCLL_Blind	1a. Complete Signaling-scFM (CondDeconf LoRA, s42)	0.5	0.8128960000000001	0.8356819999999999
+GSE152469_PureCLL_Blind	1a. Complete Signaling-scFM (CondDeconf LoRA, s42)	0.7	0.741778	0.7708030000000001
+GSE152469_PureCLL_Blind	1b. Signaling-scFM + FixedLen-256 Truncation (P0-6)	0.0	0.847765	0.8998609999999998
+GSE152469_PureCLL_Blind	1b. Signaling-scFM + FixedLen-256 Truncation (P0-6)	0.3	0.85927	0.8776369999999999
+GSE152469_PureCLL_Blind	1b. Signaling-scFM + FixedLen-256 Truncation (P0-6)	0.5	0.801172	0.7934079999999999
+GSE152469_PureCLL_Blind	1b. Signaling-scFM + FixedLen-256 Truncation (P0-6)	0.7	0.7432380000000001	0.772008
+GSE152469_PureCLL_Blind	1c. Signaling-scFM + Explicit BranchOrth (P1-2)	0.0	0.863796	0.931403
+GSE152469_PureCLL_Blind	1c. Signaling-scFM + Explicit BranchOrth (P1-2)	0.3	0.8440529999999999	0.9093570000000001
+GSE152469_PureCLL_Blind	1c. Signaling-scFM + Explicit BranchOrth (P1-2)	0.5	0.808666	0.866288
+GSE152469_PureCLL_Blind	1c. Signaling-scFM + Explicit BranchOrth (P1-2)	0.7	0.742995	0.800688
+GSE152469_PureCLL_Blind	3. Minus Deconfounding (True NoDeconf LoRA)	0.0	0.8250280000000001	0.9530850000000001
+GSE152469_PureCLL_Blind	3. Minus Deconfounding (True NoDeconf LoRA)	0.3	0.804036	0.9317000000000001
+GSE152469_PureCLL_Blind	3. Minus Deconfounding (True NoDeconf LoRA)	0.5	0.763597	0.8885679999999999
+GSE152469_PureCLL_Blind	3. Minus Deconfounding (True NoDeconf LoRA)	0.7	0.7107349999999999	0.817921
+GSE152469_PureCLL_Blind	4. Minus LoRA Adaptation (True Frozen GF-V2)	0.0	0.886691	0.906093
+GSE152469_PureCLL_Blind	4. Minus LoRA Adaptation (True Frozen GF-V2)	0.3	0.830913	0.8543779999999999
+GSE152469_PureCLL_Blind	4. Minus LoRA Adaptation (True Frozen GF-V2)	0.5	0.7760900000000001	0.798454
+GSE152469_PureCLL_Blind	4. Minus LoRA Adaptation (True Frozen GF-V2)	0.7	0.7201580000000001	0.753663
+GSE152469_PureCLL_Blind	5a. Fair Random-Init 104M BERT (180 steps, FP32+warmup)	0.0	0.49465349999999997	0.49441599999999997
+GSE152469_PureCLL_Blind	5a. Fair Random-Init 104M BERT (180 steps, FP32+warmup)	0.3	0.5160865	0.514525
+GSE152469_PureCLL_Blind	5a. Fair Random-Init 104M BERT (180 steps, FP32+warmup)	0.5	0.512234	0.511807
+GSE152469_PureCLL_Blind	5a. Fair Random-Init 104M BERT (180 steps, FP32+warmup)	0.7	0.49455750000000004	0.49477899999999997
+GSE152469_PureCLL_Blind	5b. Fair Random-Init 104M BERT (450 steps, FP32+warmup)	0.0	0.528937	0.523894
+GSE152469_PureCLL_Blind	5b. Fair Random-Init 104M BERT (450 steps, FP32+warmup)	0.3	0.520077	0.5175590000000001
+GSE152469_PureCLL_Blind	5b. Fair Random-Init 104M BERT (450 steps, FP32+warmup)	0.5	0.5416395	0.540626
+GSE152469_PureCLL_Blind	5b. Fair Random-Init 104M BERT (450 steps, FP32+warmup)	0.7	0.5181445	0.5168919999999999
+GSE152469_PureCLL_Blind	5c. Fair Compact Scratch Transformer (4L-256d, 9.7M, 800s)	0.0	0.5577755	0.563691
+GSE152469_PureCLL_Blind	5c. Fair Compact Scratch Transformer (4L-256d, 9.7M, 800s)	0.3	0.42811899999999997	0.433778
+GSE152469_PureCLL_Blind	5c. Fair Compact Scratch Transformer (4L-256d, 9.7M, 800s)	0.5	0.62087	0.613637
+GSE152469_PureCLL_Blind	5c. Fair Compact Scratch Transformer (4L-256d, 9.7M, 800s)	0.7	0.6201990000000001	0.612252
+GSE152469_PureCLL_Blind	6a. Fair 5-Anchor ElasticNet (CV)	0.0	0.868957	0.8764649999999999
+GSE152469_PureCLL_Blind	6a. Fair 5-Anchor ElasticNet (CV)	0.3	0.7227629999999998	0.723034
+GSE152469_PureCLL_Blind	6a. Fair 5-Anchor ElasticNet (CV)	0.5	0.6845970000000001	0.681766
+GSE152469_PureCLL_Blind	6a. Fair 5-Anchor ElasticNet (CV)	0.7	0.646372	0.6414390000000001
+GSE111014_4Fold_LOPO	6a. Fair 5-Anchor ElasticNet (CV)	0.0	0.9526293957404656	0.6867651064883605
+GSE111014_4Fold_LOPO	6a. Fair 5-Anchor ElasticNet (CV)	0.3	0.9105239805184084	0.6373836057454185
+GSE111014_4Fold_LOPO	6a. Fair 5-Anchor ElasticNet (CV)	0.5	0.8736922156182929	0.6101935776787188
+GSE111014_4Fold_LOPO	6a. Fair 5-Anchor ElasticNet (CV)	0.7	0.8165700842000991	0.5850449892686148

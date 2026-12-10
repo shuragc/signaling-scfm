@@ -1,0 +1,24 @@
+column_name	dtype	required_level	applies_to	allowed_values_or_range	purpose_phase	description
+obs_id	string	required	all_h5ad	unique_non_empty	Phase0_5	Unique cell barcode (scRNA) or sample_id (Bulk/Microarray)
+sample_id	string	required	all_h5ad	FK:sample_anchor_metadata.sample_id	Phase0_5	Links every cell/profile back to sample-level anchor & treatment metadata
+global_patient_id	string	required	all_h5ad	FK:patient_metadata.global_patient_id	Phase0_5	Primary anti-leakage grouping key (STRICTLY isolated across splits)
+cohort_id	string	required	all_h5ad	FK:cohort_registry.cohort_id	Phase0_5	Dataset/study identifier for batch adjustment and cross-cohort eval
+modality	category	required	all_h5ad	scRNA_10x|scRNA_GoT|scRNA_TARGETseq|CITE_seq|Bulk_RNAseq|Microarray|Pseudobulk	Phase0_5	Assay modality for platform-shift handling (scGPT vs Geneformer V2)
+tissue_compartment	category	required	all_h5ad	LN|BM|BM_CD34|PB|InVitro_Primary|InVitro_CellLine|Unknown	Phase0_4	Anatomical or experimental compartment
+cell_type_coarse	category	required	scRNA	CLL_B_cell|Normal_B_cell|HSPC_CD34|Myeloid|Erythroid|Megakaryocyte|T_cell|NK_cell|Ambiguous_Doublet|Other	Phase0_4	Lineage label to isolate malignant B/HSPC cells and avoid PBMC composition confounding
+is_target_malignant_cell	bool	required	all_h5ad	true|false	Phase0_4	Boolean mask selecting pure CLL B cells or MPN HSPCs for pathway modeling
+genotype_call	category	recommended	mpn_single_cell	JAK2_V617F_mut|CALR_mut|MPL_mut|WT|Ambiguous|NA	Phase1_4	Single-cell mutation status from GoT / TARGET-seq amplicons (isogenic anchor)
+genotype_mut_reads	int32	optional	mpn_single_cell	>=0 or -1(NA)	Phase1_2	Mutant allele amplicon read/UMI count supporting genotype_call
+genotype_wt_reads	int32	optional	mpn_single_cell	>=0 or -1(NA)	Phase1_2	Wild-type allele amplicon read/UMI count supporting genotype_call
+total_counts	float32	required	scRNA_and_RNAseq	>0	Phase0_4	Total UMI / read depth (explicit adversarial confounder target in Phase 2)
+n_genes_by_counts	int32	required	scRNA_and_RNAseq	>0	Phase0_4	Detected gene count per cell/sample (for dropout stress-testing)
+pct_counts_mt	float32	required	scRNA	0.0..100.0	Phase0_1	Mitochondrial transcript percentage for QC filtering
+S_score	float32	required	scRNA	float	Phase0_4	Cell-cycle S-phase score (explicit adversarial confounder target in Phase 2)
+G2M_score	float32	required	scRNA	float	Phase0_4	Cell-cycle G2M-phase score (explicit adversarial confounder target in Phase 2)
+cell_cycle_phase	category	required	scRNA	G1|S|G2M|NA	Phase0_4	Discrete cell-cycle phase
+cxcr4_cd5_egress_index	float32	required	cll	float (expr_CXCR4 - expr_CD5)	Phase0_4	CLL lymphoid homing/egress confounder index (regressed/penalized in Phase 2)
+treatment_days	float32	required	all_h5ad	>=0 or NaN	Phase0_4	Exact days on BTKi / JAKi therapy (0 = untreated/baseline)
+anchor_ordinal_level	category	required	all_h5ad	2_High_Active|1_Intermediate_Baseline|0_Low_Blocked|NA_Unlabeled	Phase1_2	Ordered causal pathway activity supervision level (monotonic ranking loss)
+branch_target_label	category	required	all_h5ad	BCR_Total|BTK_NFkB_High|BTK_NFkB_Blocked|PI3K_Bypass|STAT5_Axis|STAT1_Axis|JAK_STAT_Blocked|Bypass_DUSP6_MAPK|NA	Phase2_4	Sub-pathway branch decoupling target label
+split_partition	category	required	all_h5ad	train|val|test_internal|test_loco|test_external_transfer|exclude	Phase0_4	Inherited strictly from patient_metadata.tsv (NEVER assigned independently at cell level)
+cv_fold	string	required	all_h5ad	0|1|2|3|4|NA	Phase0_2	Cross-validation fold inherited strictly from patient_metadata.tsv

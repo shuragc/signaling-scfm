@@ -1,0 +1,80 @@
+# === Python & Jupyter ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+build/
+dist/
+
+# === OS & Editor ===
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.swp
+.vscode/settings.json
+
+# === Local Path Configuration ===
+configs/paths.yaml
+
+# === Large Biological Data (NEVER commit to Git) ===
+data/raw/**
+!data/raw/.gitkeep
+data/non_sequencing/**
+!data/non_sequencing/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+data/interim/**
+!data/interim/.gitkeep
+data/external_warehouse/**
+
+# Temporary download artifacts & logs
+*.part
+*.tmp
+data/manifest/*.log
+data/manifest/local_warehouse_index.tsv
+
+# === Pretrained scFM Weights & LoRA Checkpoints ===
+models/**
+!models/.gitkeep
+!models/README.md
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.pkl
+*.h5ad
+*.h5
+*.loom
+*.rds
+*.rdata
+*.RData
+*.mtx
+*.mtx.gz
+*.tar
+*.tar.gz
+*.zip
+*.bw
+*.bigWig
+*.bam
+*.fastq.gz
+
+# === Heavy Intermediate Outputs & Logs ===
+results/**/checkpoints/
+results/**/embeddings/
+results/**/cache/
+results/phase*/figures/
+results/mpn_jakstat/figures/
+logs/
+*.log
+
+# === Unpublished Manuscripts & Drafts ===
+docs/manuscript_*.docx
+docs/manuscript_*EndNote*
+docs/manuscript_Genome_Biology_draft.md

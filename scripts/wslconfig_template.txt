@@ -1,0 +1,9 @@
+# Copy to %USERPROFILE%\.wslconfig and run `wsl --shutdown` to apply
+# Tailored for 64 GB host RAM + RTX 5090 Laptop 24 GB VRAM (Blackwell sm_120)
+[wsl2]
+memory=48GB
+processors=16
+swap=16GB
+localhostForwarding=true
+autoMemoryReclaim=gradual
+networkingMode=mirrored
