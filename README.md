@@ -116,7 +116,7 @@ For GPU acceleration (PyTorch CUDA `bf16` + native SDPA), install PyTorch matchi
 Download `Geneformer-V2-104M` (`ctheodoris/Geneformer`) and optionally `scGPT_human` (`bowang-lab/scGPT`) via `scripts/05_download_scfm_weights.sh` (see `models/README.md`) and point `SIGNALING_SCFM_GF_DIR` (and optionally `SIGNALING_SCFM_SCGPT_DIR`) to the downloaded directories.
 
 ### 3. Download Signaling-scFM LoRA & CLIP Checkpoints
-Trained production LoRA adapters (`geneformer_v2_cond_deconf`, `scgpt_human_cond_deconf`, `mpn_clean_prod`, `mpn_clean_loco_a`, `gf_v2_loco1_bulk_only`) and cross-modal CLIP projection checkpoints (`phase3_clip/*.pt`) are distributed via **GitHub Releases** (`signaling_scfm_checkpoints_v0.1.0.zip`) and **Zenodo** rather than Git history. Extract the archive into the repository root so that `checkpoints/` sits alongside `signaling_scfm/`:
+Trained production LoRA adapters (`geneformer_v2_cond_deconf`, `scgpt_human_cond_deconf`, `mpn_clean_prod`, `mpn_clean_loco_a`, `gf_v2_loco1_bulk_only`) and cross-modal CLIP projection checkpoints (`phase3_clip/*.pt`) are distributed via **GitHub Releases** ([v0.1.0](https://github.com/shuragc/signaling-scfm/releases/tag/v0.1.0), `signaling_scfm_checkpoints_v0.1.0.zip`) rather than Git history. Extract the archive into the repository root so that `checkpoints/` sits alongside `signaling_scfm/`:
 ```bash
 unzip signaling_scfm_checkpoints_v0.1.0.zip -d .
 ```
@@ -126,8 +126,12 @@ Copy `configs/paths.example.yaml` to `configs/paths.yaml` (gitignored) or config
 
 ---
 
-## License & Contact
+## Archive, License & Contact
 
+- **Zenodo Archive (`v0.1.0`)**: [10.5281/zenodo.25045065](https://doi.org/10.5281/zenodo.25045065) (Concept DOI: [10.5281/zenodo.25045064](https://doi.org/10.5281/zenodo.25045064))
+- **Authors**: Chao Guo<sup>*</sup> (ORCID: [0000-0003-3729-4594](https://orcid.org/0000-0003-3729-4594)), Ya-yue Gao, and Zhen-ling Li — Department of Hematology, China-Japan Friendship Hospital
+- **Correspondence**: Chao Guo (`guochao@cjfh.org.cn`)
+- **Funding**: Not applicable.
+- **Competing Interests**: No conflict of interest was reported.
 - **License**: Released under the [MIT License](LICENSE).
-- **Correspondence**: Chao Guo (`guochao@zryhyy.org.cn`), Department of Hematology, China-Japan Friendship Hospital.
 

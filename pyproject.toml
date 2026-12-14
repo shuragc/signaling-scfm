@@ -8,7 +8,11 @@ version = "0.1.0"
 description = "Within-stratum decorrelated single-cell foundation model LoRA + cross-modal CLIP alignment for signaling pathway inference (CLL BCR & MPN JAK-STAT)"
 readme = "README.md"
 license = { file = "LICENSE" }
-authors = [{ name = "Chao Guo", email = "guochao@zryhyy.org.cn" }]
+authors = [
+    { name = "Chao Guo", email = "guochao@cjfh.org.cn" },
+    { name = "Ya-yue Gao" },
+    { name = "Zhen-ling Li" },
+]
 requires-python = ">=3.10"
 dependencies = [
     "numpy>=1.24",
