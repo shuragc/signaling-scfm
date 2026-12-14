@@ -10,8 +10,8 @@ readme = "README.md"
 license = { file = "LICENSE" }
 authors = [
     { name = "Chao Guo", email = "guochao@cjfh.org.cn" },
-    { name = "Ya-yue Gao" },
-    { name = "Zhen-ling Li" },
+    { name = "Ya-yue Gao", email = "gaoyayue@cjfh.org.cn" },
+    { name = "Zhen-ling Li", email = "lizhenling@cjfh.org.cn" },
 ]
 requires-python = ">=3.10"
 dependencies = [
